@@ -1,0 +1,3 @@
+# Welcome to to the EasyDiscordWebhooks wiki!
+
+## This page is currently under construction please be patient...
